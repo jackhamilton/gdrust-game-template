@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bojonmb4eeph1"]
 
-[node name="SampleUi" type="CenterContainer"]
+[node name="SampleUi" type="CenterContainer" unique_id=2095410607]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -13,6 +13,6 @@ offset_bottom = 360.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ButtonSampleUI" type="ButtonSampleUI" parent="."]
+[node name="ButtonSampleUI" type="ButtonSampleUI" parent="." unique_id=1964196740]
 custom_minimum_size = Vector2(404, 89)
 layout_mode = 2
